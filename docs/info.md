@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It's a half adder that allows for binary addition
 
 ## How to test
 
-Explain how to use your project
+If the sum is zero the display should have no lights on and if the sum or carry is 1 it should 1 on the display
 
 ## External hardware
 
